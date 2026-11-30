@@ -10,6 +10,15 @@ Jöle → Kurabiye → Marshmallow → Çikolata → Gummy → Dondurma → Maka
 Godot 4.7 ile `project.godot` dosyasını aç ve F5'e bas. Fare dokunmayı taklit eder.
 Geliştirme sürümünde **T** tuşu sıradaki temaya geçer.
 
+## Bilgisayara kurma (Windows)
+```
+powershell -ExecutionPolicy Bypass -File tests/tools/install_windows.ps1
+```
+Oyunu `build/windows/JoleBlok.exe` olarak dışa aktarır (tek dosya), `%LOCALAPPDATA%\Programs\Jole Blok`
+altına kopyalar, Masaüstü ve Başlat menüsüne "Jöle Blok" kısayolu ekler. Yönetici izni gerekmez.
+Oyunu güncellemek için aynı komutu yeniden çalıştırın; kaldırmak için `-Uninstall` ekleyin.
+Godot 4.7.2 Windows dışa aktarma şablonları kurulu olmalı.
+
 ## Testler
 ```
 godot --headless --path . -s tests/run_tests.gd     # mantık: tahta, silme, puan, şekiller, dağıtım kuralları
@@ -26,6 +35,8 @@ Araçlar (`tests/tools/`):
 | `text_center.gd -- <png>` | Yazıların kutularında ortalı olup olmadığını ölçer |
 | `make_audio.py <klasör>` | Bütün ses efektlerini ve müziği sentezler (numpy, scipy, ffmpeg) |
 | `cube_glb.py check <glb>` | Gelen küp modelini sözleşmeye göre denetler (düğüm, malzeme, boyut, animasyon) |
+| `make_icon.gd -- <png>` + `make_ico.py <png> <ico> [png]` | Uygulama simgesini jöle küpünden çizer |
+| `install_windows.ps1` | Windows'a kurar (yukarıya bakın) |
 | `cube_glb.py fix <gelen> <hedef>` | Sıfır ölçekleri 0.001 yapar (Godot "Basis must be normalized" hatası vermesin) |
 
 Proje notları ve çalışma düzeni: [beyin.md](beyin.md).

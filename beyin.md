@@ -116,11 +116,8 @@ Gerekirse skora bağlı bir zorluk eğrisi eklenebilir.
   `fix <gelen.glb> assets/models/cube_<id>.glb` sıfır ölçekleri 0,001 yapar.
 
 ## Durum
-- Tamam: 9 küp, 5 arka plan (jöle, kurabiye, marshmallow, çikolata, gummy),
-  arayüz, sesler, dağıtım, GitHub'a ilk yükleme.
-- Bekleyen:
-  - 4 arka plan: bg_icecream, bg_macaron, bg_donut, bg_hardcandy (.webp, assets/ui).
-    Promptları verildi; gelene kadar bu temalar varsayılan dükkân arka planını kullanır.
+- Tamam: 9 küp, 9 arka plan, arayüz, sesler, dağıtım, GitHub, uygulama simgesi,
+  Windows kurulumu (tests/tools/install_windows.ps1; Masaüstü + Başlat kısayolu).
 - Yapılmadı: oyun ortasında kayıt, Android dışa aktarımı, zorluk eğrisi (isteğe bağlı).
 - Açık sorular:
   - Oyunun adı "Jöle Blok" kalacak mı?

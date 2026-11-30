@@ -1,0 +1,10 @@
+# Godot 4 önbelleği (açılışta yeniden üretilir)
+.godot/
+*.tmp
+# Dışa aktarma çıktıları
+/build/
+/export/
+*.apk
+*.aab
+# Claude Design'dan gelen ham paketler (içerikleri assets altına açıldı)
+assets/models/*.zip

@@ -25,6 +25,10 @@ Araçlar (`tests/tools/`):
 | `cube_render.gd -- <tema_id> <png>` | Bir temanın küpünü 7 renkte ve 7 ifadede çizer |
 | `text_center.gd -- <png>` | Yazıların kutularında ortalı olup olmadığını ölçer |
 | `make_audio.py <klasör>` | Bütün ses efektlerini ve müziği sentezler (numpy, scipy, ffmpeg) |
+| `cube_glb.py check <glb>` | Gelen küp modelini sözleşmeye göre denetler (düğüm, malzeme, boyut, animasyon) |
+| `cube_glb.py fix <gelen> <hedef>` | Sıfır ölçekleri 0.001 yapar (Godot "Basis must be normalized" hatası vermesin) |
+
+Proje notları ve çalışma düzeni: [beyin.md](beyin.md).
 
 ## Yapı
 | Dosya | Görev |

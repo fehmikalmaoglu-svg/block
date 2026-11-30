@@ -19,6 +19,14 @@ altına kopyalar, Masaüstü ve Başlat menüsüne "Jöle Blok" kısayolu ekler.
 Oyunu güncellemek için aynı komutu yeniden çalıştırın; kaldırmak için `-Uninstall` ekleyin.
 Godot 4.7.2 Windows dışa aktarma şablonları kurulu olmalı.
 
+Başkalarına verilecek kurulum programı (`build/JoleBlok-Kurulum.exe`, ~39 MB):
+```
+powershell -ExecutionPolicy Bypass -File tests/tools/installer/build_installer.ps1
+```
+Oyunu dışa aktarır, sıkıştırıp `tests/tools/installer/Kurulum.cs` ile tek exe'ye gömer (Windows'taki .NET
+derleyicisi yeterli). Kurulum yönetici izni istemez, kısayolları ekler ve Ayarlar > Uygulamalar'dan kaldırılabilir.
+Hazır kurulum dosyası GitHub'da **Releases** sayfasındadır.
+
 ## Testler
 ```
 godot --headless --path . -s tests/run_tests.gd     # mantık: tahta, silme, puan, şekiller, dağıtım kuralları
